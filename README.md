@@ -1,2 +1,1 @@
-# mc-commandspec
-Mission Control: Command Spec
+Mission Control: Command Spec Releases
